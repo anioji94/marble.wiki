@@ -18,6 +18,7 @@
 ## Nice-to Haves
 
 * Audio & Haptic Feedback 
+* Icons for each entry - e.g (takeaway/clothes/travel/drinking||smoking) User selects one and it gets rendered in the recent marble entries.
 * Social Nice-to Haves
      - Achievements? (Badges)
 * Interactive Aspect - Paper Toss style flick into the marble jar?
