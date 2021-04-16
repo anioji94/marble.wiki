@@ -1,5 +1,6 @@
 ## Colour Scheme
-[Scheme](https://coolors.co/e6fffa-82a993-faf5f0-f6db6e)
+![](https://coolors.co/e6fffa-82a993-faf5f0-f6db6e)
+[Click Here to view the Colour Scheme!](https://coolors.co/e6fffa-82a993-faf5f0-f6db6e)
 
 ### Light Cyan [E6FFFA]
 Background colour. 
